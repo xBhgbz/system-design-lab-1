@@ -1,0 +1,336 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.0.6 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36" version="28.0.6">
+  <diagram name='Система бронирования отелей - Containers' id='Containers'>
+    <mxGraphModel dx='0' dy='0' grid='1' gridSize='10' guides='1' tooltips='1' connect='1' arrows='1' fold='1' page='1' pageScale='1' pageWidth='4720' pageHeight='3762' math='0' shadow='0'>
+      <root>
+        <mxCell id='93750188-7b1b-4444-96ab-dcab383ded95'/>
+        <mxCell id='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' parent='93750188-7b1b-4444-96ab-dcab383ded95'/>
+        <object placeholders='1' c4Name='Гость' c4Type='Person' c4Description='Неавторизованный пользователь, который может только просматривать' label='&lt;font style=&quot;font-size:34px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size:24px&quot; color=&quot;#ffffff&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;' id='1' structurizr.dsl.identifier='guest' >
+          <mxCell style='shape=mxgraph.c4.person2;rounded=0;whiteSpace=wrap;html=1;fontSize=19;labelBackgroundColor=none;fillColor=#08427b;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#052e56;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];' vertex='1' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4'>
+            <mxGeometry x='208' y='2454' width='400' height='400' as='geometry' />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Name='Зарегистрированный пользователь' c4Type='Person' c4Description='Авторизованный пользователь, который может бронировать отели' label='&lt;font style=&quot;font-size:34px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size:24px&quot; color=&quot;#ffffff&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;' id='2' structurizr.dsl.identifier='user' >
+          <mxCell style='shape=mxgraph.c4.person2;rounded=0;whiteSpace=wrap;html=1;fontSize=19;labelBackgroundColor=none;fillColor=#08427b;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#052e56;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];' vertex='1' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4'>
+            <mxGeometry x='208' y='3145' width='400' height='400' as='geometry' />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Name='Администратор отеля' c4Type='Person' c4Description='Представитель отеля, управляющий информацией о нем' label='&lt;font style=&quot;font-size:34px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size:24px&quot; color=&quot;#ffffff&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;' id='3' structurizr.dsl.identifier='manager' >
+          <mxCell style='shape=mxgraph.c4.person2;rounded=0;whiteSpace=wrap;html=1;fontSize=19;labelBackgroundColor=none;fillColor=#08427b;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#052e56;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];' vertex='1' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4'>
+            <mxGeometry x='208' y='1391' width='400' height='400' as='geometry' />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Name='Системный администратор' c4Type='Person' c4Description='Управляет системой' label='&lt;font style=&quot;font-size:34px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size:24px&quot; color=&quot;#ffffff&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;' id='4' structurizr.dsl.identifier='admin' >
+          <mxCell style='shape=mxgraph.c4.person2;rounded=0;whiteSpace=wrap;html=1;fontSize=19;labelBackgroundColor=none;fillColor=#08427b;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#052e56;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];' vertex='1' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4'>
+            <mxGeometry x='208' y='562' width='400' height='400' as='geometry' />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Name='Эквайринг' c4Type='Software System' c4Technology='${c4Technology}' c4Description='Внешняя система для обработки платежей' label='&lt;font style=&quot;font-size:34px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size:24px&quot; color=&quot;#ffffff&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;' id='5' structurizr.dsl.identifier='paymentsystem' >
+          <mxCell style='rounded=1;whiteSpace=wrap;html=1;fontSize=19;labelBackgroundColor=none;fillColor=#787878;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#545454;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];' vertex='1' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4'>
+            <mxGeometry x='1708' y='3237' width='450' height='300' as='geometry' />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Name='Email-сервис' c4Type='Software System' c4Technology='${c4Technology}' c4Description='Внешний сервис для отправки email пользователям' label='&lt;font style=&quot;font-size:34px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size:24px&quot; color=&quot;#ffffff&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;' id='6' structurizr.dsl.identifier='emailsystem' >
+          <mxCell style='rounded=1;whiteSpace=wrap;html=1;fontSize=19;labelBackgroundColor=none;fillColor=#787878;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#545454;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];' vertex='1' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4'>
+            <mxGeometry x='3958' y='3237' width='450' height='300' as='geometry' />
+          </mxCell>
+        </object>
+
+        <object placeholders='1' c4Name='Веб-приложение администратора отеля' c4Type='Container' c4Technology='Frontend Framework + JS' c4Description='Предоставляет пользовательский интерфейс для управления своим отелем' label='&lt;font style=&quot;font-size:34px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size:24px&quot; color=&quot;#ffffff&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;' id='10' structurizr.dsl.identifier='managerwebapp' >
+          <mxCell style='rounded=1;whiteSpace=wrap;html=1;fontSize=19;labelBackgroundColor=none;fillColor=#3297fb;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#2369af;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];' vertex='1' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4'>
+            <mxGeometry x='958' y='1391' width='450' height='300' as='geometry' />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Name='ManagerGateway' c4Type='Container' c4Technology='C++ POCO' c4Description='API для администраторов отелей. Сервис маршрутизирует запросы к другим сервисам, аунтефикация, авторизация' label='&lt;font style=&quot;font-size:34px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size:24px&quot; color=&quot;#ffffff&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;' id='11' structurizr.dsl.identifier='managergateway' >
+          <mxCell style='rounded=1;whiteSpace=wrap;html=1;fontSize=19;labelBackgroundColor=none;fillColor=#3297fb;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#2369af;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];' vertex='1' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4'>
+            <mxGeometry x='1708' y='1854' width='450' height='300' as='geometry' />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Name='Веб-приложение администратора платформы' c4Type='Container' c4Technology='Frontend Framework + JS' c4Description='Предоставляет пользовательский интерфейс для поиска пользователей и других функций необходимых для администрирования' label='&lt;font style=&quot;font-size:34px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size:24px&quot; color=&quot;#ffffff&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;' id='12' structurizr.dsl.identifier='adminwebapp' >
+          <mxCell style='rounded=1;whiteSpace=wrap;html=1;fontSize=19;labelBackgroundColor=none;fillColor=#3297fb;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#2369af;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];' vertex='1' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4'>
+            <mxGeometry x='958' y='562' width='450' height='300' as='geometry' />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Name='AdminGateway' c4Type='Container' c4Technology='C++ POCO' c4Description='API для администраторов системы. Сервис маршрутизирует запросы к другим сервисам, аунтефикация, авторизация' label='&lt;font style=&quot;font-size:34px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size:24px&quot; color=&quot;#ffffff&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;' id='13' structurizr.dsl.identifier='admingateway' >
+          <mxCell style='rounded=1;whiteSpace=wrap;html=1;fontSize=19;labelBackgroundColor=none;fillColor=#3297fb;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#2369af;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];' vertex='1' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4'>
+            <mxGeometry x='1708' y='1254' width='450' height='300' as='geometry' />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Name='UserService' c4Type='Container' c4Technology='C++ POCO' c4Description='Управляет учетными записями и профилями пользователей. Отвечает за аунтефикацию и хранения прав доступа пользователей' label='&lt;font style=&quot;font-size:34px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size:24px&quot; color=&quot;#ffffff&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;' id='14' structurizr.dsl.identifier='userservice' >
+          <mxCell style='rounded=1;whiteSpace=wrap;html=1;fontSize=19;labelBackgroundColor=none;fillColor=#3297fb;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#2369af;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];' vertex='1' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4'>
+            <mxGeometry x='2458' y='1758' width='450' height='300' as='geometry' />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Name='БД UserService' c4Type='Container' c4Technology='PostgreSQL' c4Description='Хранит данные пользователей: логин, хеш посоленного пароля, имя, фамилию. Хранит все кабинеты администраторов отелей и какие пользователи имеют к ним доступ' label='&lt;font style=&quot;font-size:34px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size:24px&quot; color=&quot;#ffffff&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;' id='15' structurizr.dsl.identifier='userdb' >
+          <mxCell style='shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;fontSize=19;labelBackgroundColor=none;fillColor=#3297fb;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#2369af;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];' vertex='1' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4'>
+            <mxGeometry x='3208' y='929' width='450' height='300' as='geometry' />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Name='HotelService' c4Type='Container' c4Technology='C++ POCO' c4Description='Управляет отелями. Отвечает за хранение, фильтрацию и поиск отелей' label='&lt;font style=&quot;font-size:34px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size:24px&quot; color=&quot;#ffffff&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;' id='16' structurizr.dsl.identifier='hotelservice' >
+          <mxCell style='rounded=1;whiteSpace=wrap;html=1;fontSize=19;labelBackgroundColor=none;fillColor=#3297fb;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#2369af;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];' vertex='1' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4'>
+            <mxGeometry x='2458' y='1158' width='450' height='300' as='geometry' />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Name='БД HotelService' c4Type='Container' c4Technology='PostgreSQL' c4Description='Хранит данные отелей: название, город, кабинет администратора, а также категории номеров' label='&lt;font style=&quot;font-size:34px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size:24px&quot; color=&quot;#ffffff&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;' id='17' structurizr.dsl.identifier='hoteldb' >
+          <mxCell style='shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;fontSize=19;labelBackgroundColor=none;fillColor=#3297fb;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#2369af;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];' vertex='1' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4'>
+            <mxGeometry x='3208' y='329' width='450' height='300' as='geometry' />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Name='BookingService' c4Type='Container' c4Technology='C++ POCO' c4Description='Управляет номерами и бронями. Отвечает за бронирование номеров' label='&lt;font style=&quot;font-size:34px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size:24px&quot; color=&quot;#ffffff&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;' id='18' structurizr.dsl.identifier='bookingservice' >
+          <mxCell style='rounded=1;whiteSpace=wrap;html=1;fontSize=19;labelBackgroundColor=none;fillColor=#3297fb;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#2369af;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];' vertex='1' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4'>
+            <mxGeometry x='2458' y='2666' width='450' height='300' as='geometry' />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Name='БД BookingService' c4Type='Container' c4Technology='PostgreSQL' c4Description='Хранит бронирования: категория номера, даты брони, кто забронировал, статус брони' label='&lt;font style=&quot;font-size:34px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size:24px&quot; color=&quot;#ffffff&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;' id='19' structurizr.dsl.identifier='bookingdb' >
+          <mxCell style='shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;fontSize=19;labelBackgroundColor=none;fillColor=#3297fb;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#2369af;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];' vertex='1' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4'>
+            <mxGeometry x='3208' y='2729' width='450' height='300' as='geometry' />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Name='MetricsService' c4Type='Container' c4Technology='C++ POCO' c4Description='Хранит исторические данные о действиях пользователей, по которым могут строится дашборды (в будущем, пока что только для аудита)' label='&lt;font style=&quot;font-size:34px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size:24px&quot; color=&quot;#ffffff&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;' id='20' structurizr.dsl.identifier='metricsservice' >
+          <mxCell style='rounded=1;whiteSpace=wrap;html=1;fontSize=19;labelBackgroundColor=none;fillColor=#3297fb;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#2369af;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];' vertex='1' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4'>
+            <mxGeometry x='3208' y='1529' width='450' height='300' as='geometry' />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Name='БД MetricsService' c4Type='Container' c4Technology='Clickhouse' c4Description='Хранит события: кто сделал, когда сделал, что сделал. MatView для метрик по этим данным' label='&lt;font style=&quot;font-size:34px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size:24px&quot; color=&quot;#ffffff&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;' id='21' structurizr.dsl.identifier='metricsdb' >
+          <mxCell style='shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;fontSize=19;labelBackgroundColor=none;fillColor=#3297fb;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#2369af;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];' vertex='1' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4'>
+            <mxGeometry x='3958' y='1529' width='450' height='300' as='geometry' />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Name='Отправщик email' c4Type='Container' c4Technology='C++ POCO' c4Description='Асинхронно отправляет email из системы во внешнюю систему' label='&lt;font style=&quot;font-size:34px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size:24px&quot; color=&quot;#ffffff&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;' id='22' structurizr.dsl.identifier='emailhandler' >
+          <mxCell style='rounded=1;whiteSpace=wrap;html=1;fontSize=19;labelBackgroundColor=none;fillColor=#3297fb;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#2369af;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];' vertex='1' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4'>
+            <mxGeometry x='3208' y='2129' width='450' height='300' as='geometry' />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Name='Открытое файловое хранилище' c4Type='Container' c4Technology='S3' c4Description='Хранит изображения для отелей и номеров' label='&lt;font style=&quot;font-size:34px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size:24px&quot; color=&quot;#ffffff&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;' id='23' structurizr.dsl.identifier='imagess3' >
+          <mxCell style='shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;fontSize=19;labelBackgroundColor=none;fillColor=#3297fb;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#2369af;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];' vertex='1' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4'>
+            <mxGeometry x='2458' y='558' width='450' height='300' as='geometry' />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Name='Веб-приложение пользователя' c4Type='Container' c4Technology='Frontend Framework + JS' c4Description='Предоставляет пользовательский интерфейс для поиска отелей и управлением бронирования' label='&lt;font style=&quot;font-size:34px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size:24px&quot; color=&quot;#ffffff&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;' id='8' structurizr.dsl.identifier='userwebapp' >
+          <mxCell style='rounded=1;whiteSpace=wrap;html=1;fontSize=19;labelBackgroundColor=none;fillColor=#3297fb;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#2369af;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];' vertex='1' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4'>
+            <mxGeometry x='958' y='2454' width='450' height='300' as='geometry' />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Name='UserGateway' c4Type='Container' c4Technology='C++ POCO' c4Description='API для пользователей. Сервис маршрутизирует запросы к другим сервисам, аунтефикация, авторизация;' label='&lt;font style=&quot;font-size:34px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size:24px&quot; color=&quot;#ffffff&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;' id='9' structurizr.dsl.identifier='usergateway' >
+          <mxCell style='rounded=1;whiteSpace=wrap;html=1;fontSize=19;labelBackgroundColor=none;fillColor=#3297fb;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#2369af;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];' vertex='1' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4'>
+            <mxGeometry x='1708' y='2454' width='450' height='300' as='geometry' />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='REST' c4Description='Использует сайт для просмотра отелей' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='30-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='1' target='8'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='REST' c4Description='Использует сайт для просмотра отелей и бронирования номеров' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='31-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='2' target='8'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='REST' c4Description='Управляет отелями через сайт' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='32-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='3' target='10'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='REST' c4Description='Администрирует систему через панель админа' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='33-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='4' target='12'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='REST' c4Description='Отправляет запросы и метрики (клики по отелям, просмотры)' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='34-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='8' target='9'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='REST' c4Description='Отправляет запросы' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='35-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='10' target='11'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='REST' c4Description='Отправляет запросы' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='36-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='12' target='13'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='REST' c4Description='Получает картинки отелей/номеров' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='37-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='8' target='23'>
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1708" y="1104" />
+                <mxPoint x="2158" y="929" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='REST' c4Description='Получает картинки отелей/номеров' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='38-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='10' target='23'>
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1708" y="870" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='REST' c4Description='Получает картинки отелей/номеров' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='39-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='12' target='23'>
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1708" y="562" />
+                <mxPoint x="2158" y="562" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='gRPC' c4Description='Получает информацию о пользователе, аунтефицирует пользователя' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='40-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='9' target='14'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='gRPC' c4Description='Получает информацию об отелях, поиск отелей' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='41-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='9' target='16'>
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="2158" y="2304" />
+                <mxPoint x="2458" y="1608" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='gRPC' c4Description='Управляет своими бронированиями отелей' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='42-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='9' target='18'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='Kafka' c4Description='Отправляет события о действиях пользователя' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='43-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='9' target='20'>
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="2908" y="2208" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='gRPC' c4Description='Получает информацию о пользователе, аунтефицирует пользователя, проверяет его права для определенного отеля' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='44-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='11' target='14'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='gRPC' c4Description='Управление отелем' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='45-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='11' target='16'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='gRPC' c4Description='Просмотр бронирований от пользователей' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='46-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='11' target='18'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='REST' c4Description='Добавление новых картинок к отелям' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='47-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='11' target='23'>
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="2158" y="1704" />
+                <mxPoint x="2458" y="1008" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='gRPC' c4Description='Получает информацию о пользователях системы, аунтефицирует админа' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='48-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='13' target='14'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='gRPC' c4Description='Управление отелями' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='49-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='13' target='16'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='gRPC' c4Description='Управление бронированиями' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='50-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='13' target='18'>
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="2158" y="1704" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='REST' c4Description='Добавление новых картинок к отелям' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='51-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='13' target='23'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='REST' c4Description='Создает платеж для бронирования номера' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='52-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='18' target='5'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='' c4Description='Пользователь оплачивает бронирование' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;' id='53-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='2' target='5'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='REST' c4Description='Подтверждает или отклоняет платеж' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='54-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='5' target='18'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='Kafka' c4Description='Отправляет уведомления на почту о состоянии брони пользователя' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='56-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='18' target='22'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='Kafka' c4Description='Отправляет события о бронировании' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='57-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='18' target='20'>
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="3208" y="1979" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='JDBC' c4Description='Читает/Записывает' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='58-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='18' target='19'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='Kafka' c4Description='Отправляет события о регистрации пользователей' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='59-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='14' target='20'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='Kafka' c4Description='Отправляет сообщения о регистрации пользователя' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='60-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='14' target='22'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='JDBC' c4Description='Читает/Записывает' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='61-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='14' target='15'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='REST' c4Description='Отправляет сообщения из очереди на почту' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='62-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='22' target='6'>
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="3658" y="2579" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='JDBC' c4Description='Читает/Записывает' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='63-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='16' target='17'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Type='Relationship' c4Technology='SQL' c4Description='Читает/Записывает' label='&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;' id='64-'>
+          <mxCell style='endSize=20;startSize=20;jumpStyle=arc;jumpSize=16;elbow=vertical;endFill=1;whiteSpace=wrap;endArrow=block;html=1;fontSize=24;fontColor=#707070;align=center;arcSize=10;strokeColor=#707070;strokeWidth=2;metaEdit=1;resizable=0;dashed=1;dashPattern=12 12;rounded=0;curved=0;edgeStyle=none;' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4' edge='1' source='20' target='21'>
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders='1' c4Name='Система бронирования отелей' c4Type='SystemScopeBoundary' c4Application='Software System' label='&lt;font style=&quot;font-size:24px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;' id='7'>
+          <mxCell style='rounded=1;fontSize=24;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#0b4884;fontColor=%{color};strokeWidth=4;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 8;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];' vertex='1' parent='ea8795ab-aa6b-435f-aafb-e1e3aa51a0a4'>
+            <mxGeometry x='933' y='304' width='3500' height='2795' as='geometry' />
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
